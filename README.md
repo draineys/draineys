@@ -1,16 +1,16 @@
-## Hi there 👋
+<p align="center">
+<br>
+you can find me if you look in your mind, too
+<p align="center">
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dsotomfr4ksvg3fy6dcxzri54y&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true&bar_color=53b14f)](https://github.com/kittinan/spotify-github-profile)
+</p>
 
-<!--
-**draineys/draineys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <table>
+    <tr>
+      <td>
+     <p align="center">
+    19⠀ ⠀ ⠀♱ ⠀⠀ ⠀dni ⠀ not gonna talk 2 me nice <br><br>
+       <img src="https://files.catbox.moe/0s0qx0.jpeg" width="60"
+  
+  </td>
+    </p>
