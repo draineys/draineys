@@ -17,4 +17,4 @@ you can find me if you look in your mind, too
   
   </td>
     </p>
- ⠀⠀ ⠀ ⠀⠀ https://yoshicity.lurk.me/ ˚˖𓍢ִ໋❀ 
+ ⠀⠀ ⠀ ⠀[lurk](https://yoshicity.lurk.me/) ˚˖𓍢ִ໋❀ 
